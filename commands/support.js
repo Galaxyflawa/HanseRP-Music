@@ -27,7 +27,7 @@ module.exports = {
                     .replace("{replitLink}", replitLink)
                     .replace("{youtubeLink}", youtubeLink)
                 )
-                .setImage('https://cdn.discordapp.com/attachments/1113800537402527903/1236803979996958740/11.png?ex=663956f7&is=66380577&hm=3b3c19a11adcb979517a133f2907f671305d23f1f5092cf7df043e6d5cab07bc&')
+                .setImage('https://cdn.discordapp.com/attachments/1438606652226932736/1438678150832853072/49228-light-through-windows.jpg?ex=6917c0f0&is=69166f70&hm=13204917aa9ea85f5b1d17807c8860dde6a03d4b0bd856332fd0e377f11e7f9f&')
                 .setTimestamp();
 
             await interaction.reply({ embeds: [embed] });
